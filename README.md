@@ -55,11 +55,11 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Profiles | POST Create client profile, DELETE Delete client profile, GET Get profile, PATCH Updates client profile, GET Get unmasked profile, GET Get profile by version, GET Get unmasked profile by version |
-| Addresses | GET Get client addresses, POST Create client address, GET Get unmasked client addresses, DELETE Delete address, GET Get address, PATCH Update client address, GET Get unmasked address, GET Get address by version, GET Get unmasked address by version |
-| Prospects | POST Create prospect, DELETE Delete prospect, GET Get prospect, PATCH Update prospect, GET Get unmasked prospect |
-| Purchase Information | DELETE Delete purchase information, GET Get purchase information, PATCH Update purchase information, POST Create purchase information, GET Get unmasked purchase information |
-| Schemas | PUT Create or update profile schema |
+| Profiles | Post create client profile, Delete client profile, Get profile, Patch updates client profile, Get unmasked profile, Get profile by version, Get unmasked profile by version |
+| Addresses | Get client addresses, Post create client address, Get unmasked client addresses, Delete address, Get address, Patch update client address, Get unmasked address, Get address by version, Get unmasked address by version |
+| Prospects | Post create prospect, Delete prospect, Get prospect, Patch update prospect, Get unmasked prospect |
+| Purchase Information | Delete purchase information, Get purchase information, Patch update purchase information, Post create purchase information, Get unmasked purchase information |
+| Schemas | Put create or update profile schema |
 
 ---
 
