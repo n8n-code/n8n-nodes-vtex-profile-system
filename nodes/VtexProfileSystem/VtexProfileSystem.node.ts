@@ -6,32 +6,32 @@ import { purchaseInformationDescription } from './resources/purchase-information
 import { schemasDescription } from './resources/schemas';
 
 export class VtexProfileSystem implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: 'vtex-profile-system',
-		name: 'N8nDevVtexProfileSystem',
-		icon: { light: 'file:./vtex-profile-system.svg', dark: 'file:./vtex-profile-system.dark.svg' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Create shopper profiles and manage their information',
-		defaults: { name: 'vtex-profile-system' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevVtexProfileSystemApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: 'Vtex Profile System',
+                name: 'N8nDevVtexProfileSystem',
+                icon: { light: 'file:./vtex-profile-system.svg', dark: 'file:./vtex-profile-system.dark.svg' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Create and manage shopper profiles.',
+                defaults: { name: 'Vtex Profile System' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevVtexProfileSystemApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -71,6 +71,6 @@ export class VtexProfileSystem implements INodeType {
 		...prospectsDescription,
 		...purchaseInformationDescription,
 		...schemasDescription
-		],
-	};
+                ],
+        };
 }

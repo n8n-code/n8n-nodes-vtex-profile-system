@@ -53,13 +53,62 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Profiles | Post create client profile, Delete client profile, Get profile, Patch updates client profile, Get unmasked profile, Get profile by version, Get unmasked profile by version |
-| Addresses | Get client addresses, Post create client address, Get unmasked client addresses, Delete address, Get address, Patch update client address, Get unmasked address, Get address by version, Get unmasked address by version |
-| Prospects | Post create prospect, Delete prospect, Get prospect, Patch update prospect, Get unmasked prospect |
-| Purchase Information | Delete purchase information, Get purchase information, Patch update purchase information, Post create purchase information, Get unmasked purchase information |
-| Schemas | Put create or update profile schema |
+<details>
+<summary><b>Profiles</b> (7 operations)</summary>
+
+- Post Create client profile
+- Delete client profile
+- Get profile
+- Patch Updates client profile
+- Get unmasked profile
+- Get profile by version
+- Get unmasked profile by version
+
+</details>
+
+<details>
+<summary><b>Addresses</b> (9 operations)</summary>
+
+- Get client addresses
+- Post Create client address
+- Get unmasked client addresses
+- Delete address
+- Get address
+- Patch Update client address
+- Get unmasked address
+- Get address by version
+- Get unmasked address by version
+
+</details>
+
+<details>
+<summary><b>Prospects</b> (5 operations)</summary>
+
+- Post Create prospect
+- Delete prospect
+- Get prospect
+- Patch Update prospect
+- Get unmasked prospect
+
+</details>
+
+<details>
+<summary><b>Purchase Information</b> (5 operations)</summary>
+
+- Delete purchase information
+- Get purchase information
+- Patch Update purchase information
+- Post Create purchase information
+- Get unmasked purchase information
+
+</details>
+
+<details>
+<summary><b>Schemas</b> (1 operations)</summary>
+
+- Put Create or update profile schema
+
+</details>
 
 ---
 
@@ -88,13 +137,6 @@ When the vtex-profile-system API updates, this node updates too.
 
 ---
 
-## Support This Project
-
-If this node saved you hours of work, consider supporting continued development, new APIs, better error handling, and faster updates.
-
-[![Keep It Moving.](https://crypto-donate.insidexofficial.workers.dev/eyJ0aXRsZSI6IktlZXAgSXQgTW92aW5nIiwiZGVzYyI6Ik9uZSBkZXZlbG9wZXIgYnVpbHQgYSB0b29sIHRoYXQgYXV0by1nZW5lcmF0ZXNcbm44biBub2RlcyBmcm9tIGFueSBPcGVuQVBJIHNwZWMuXG5cbllvdXIgZG9uYXRpb24gZnVuZHMgbmV3IGZlYXR1cmVzLCBtb3JlIEFQSSBzdXBwb3J0LFxuYW5kIGJldHRlciB0b29saW5nIGZvciBldmVyeSBkZXZlbG9wZXIgYWZ0ZXIgeW91LiIsInRhcmdldCI6NTAwMCwiYWRkcmVzc2VzIjp7ImV0aGVyZXVtIjoiMHhmMDU1NWQ0MGRiRkI0ZTNCZjA3MDQ0MjgyQjc4RjJmRTFmNTFFZjcyIiwic29sYW5hIjoiNlpEVk5BYmpZZExEcXo4cGt3VUNHYllaNVV3QlFranB0QzU1Wk5vTFcybVUifSwiZGlzY29yZCI6Imh0dHBzOi8vZGlzY29yZC5nZy9wdERaOGU0aDkzIn0/badge)](https://n8n-code.github.io/membership/#/eyJ0aXRsZSI6IktlZXAgSXQgTW92aW5nIiwiZGVzYyI6Ik9uZSBkZXZlbG9wZXIgYnVpbHQgYSB0b29sIHRoYXQgYXV0by1nZW5lcmF0ZXNcbm44biBub2RlcyBmcm9tIGFueSBPcGVuQVBJIHNwZWMuXG5cbllvdXIgZG9uYXRpb24gZnVuZHMgbmV3IGZlYXR1cmVzLCBtb3JlIEFQSSBzdXBwb3J0LFxuYW5kIGJldHRlciB0b29saW5nIGZvciBldmVyeSBkZXZlbG9wZXIgYWZ0ZXIgeW91LiIsInRhcmdldCI6NTAwMCwiYWRkcmVzc2VzIjp7ImV0aGVyZXVtIjoiMHhmMDU1NWQ0MGRiRkI0ZTNCZjA3MDQ0MjgyQjc4RjJmRTFmNTFFZjcyIiwic29sYW5hIjoiNlpEVk5BYmpZZExEcXo4cGt3VUNHYllaNVV3QlFranB0QzU1Wk5vTFcybVUifSwiZGlzY29yZCI6Imh0dHBzOi8vZGlzY29yZC5nZy9wdERaOGU0aDkzIn0)
-
----
 
 ## License
 

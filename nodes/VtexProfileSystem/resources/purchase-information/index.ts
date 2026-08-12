@@ -1,7 +1,7 @@
 import type { INodeProperties } from 'n8n-workflow';
 
 export const purchaseInformationDescription: INodeProperties[] = [
-		{
+                {
 			"displayName": "Operation",
 			"name": "operation",
 			"type": "options",
@@ -147,7 +147,7 @@ export const purchaseInformationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -309,7 +309,7 @@ export const purchaseInformationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -471,7 +471,7 @@ export const purchaseInformationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -649,7 +649,7 @@ export const purchaseInformationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -827,7 +827,7 @@ export const purchaseInformationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",

@@ -1,7 +1,7 @@
 import type { INodeProperties } from 'n8n-workflow';
 
 export const addressesDescription: INodeProperties[] = [
-		{
+                {
 			"displayName": "Operation",
 			"name": "operation",
 			"type": "options",
@@ -195,7 +195,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -357,7 +357,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -726,7 +726,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -888,7 +888,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -906,7 +906,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -1068,7 +1068,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -1086,7 +1086,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -1248,7 +1248,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -1266,7 +1266,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -1628,7 +1628,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -1646,7 +1646,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -1834,7 +1834,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -1852,7 +1852,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -1870,7 +1870,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Version Id",
+			"displayName": "Address Version ID",
 			"name": "addressVersionId",
 			"required": true,
 			"description": "ID of the version of a given client's address as returned by endpoints that create or update address information in the `version` field.",
@@ -2058,7 +2058,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Profile Id",
+			"displayName": "Profile ID",
 			"name": "profileId",
 			"required": true,
 			"description": "ID of the client's profile as returned by the Create profile endpoint's response, in the `id` field. It can also be an `alternativeKey` according to your custom profile schema. In this case, this request should also send the `alternativeKey` parameter.",
@@ -2076,7 +2076,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Id",
+			"displayName": "Address ID",
 			"name": "addressId",
 			"required": true,
 			"description": "ID of a client's specific address as returned in the Create client address endpoint's response, in the `id` field.",
@@ -2094,7 +2094,7 @@ export const addressesDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Address Version Id",
+			"displayName": "Address Version ID",
 			"name": "addressVersionId",
 			"required": true,
 			"description": "ID of the version of a given client's address as returned by endpoints that create or update address information in the `version` field.",

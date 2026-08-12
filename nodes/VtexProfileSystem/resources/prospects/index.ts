@@ -1,7 +1,7 @@
 import type { INodeProperties } from 'n8n-workflow';
 
 export const prospectsDescription: INodeProperties[] = [
-		{
+                {
 			"displayName": "Operation",
 			"name": "operation",
 			"type": "options",
@@ -282,7 +282,7 @@ export const prospectsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Prospect Id",
+			"displayName": "Prospect ID",
 			"name": "prospectId",
 			"required": true,
 			"description": "ID of the prospect as returned by the Create prospect endpoint's response, in the `id` field.",
@@ -419,7 +419,7 @@ export const prospectsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Prospect Id",
+			"displayName": "Prospect ID",
 			"name": "prospectId",
 			"required": true,
 			"description": "ID of the prospect as returned by the Create prospect endpoint's response, in the `id` field.",
@@ -556,7 +556,7 @@ export const prospectsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Prospect Id",
+			"displayName": "Prospect ID",
 			"name": "prospectId",
 			"required": true,
 			"description": "ID of the prospect as returned by the Create prospect endpoint's response, in the `id` field.",
@@ -709,7 +709,7 @@ export const prospectsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Prospect Id",
+			"displayName": "Prospect ID",
 			"name": "prospectId",
 			"required": true,
 			"description": "ID of the prospect as returned by the Create prospect endpoint's response, in the `id` field.",
